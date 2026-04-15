@@ -1,0 +1,4 @@
+# https://developers.home-assistant.io/docs/apps/repository#repository-configuration
+name: Radio Broadcaster
+url: 'https://github.com/Yagoor/app-radio-broadcaster'
+maintainer: Yagoor <yago.rosario@hotmail.com.br>

@@ -1,0 +1,20 @@
+# https://developers.home-assistant.io/docs/apps/configuration#app-configuration
+name: Radio Broadcaster
+version: "0.1.0"
+slug: radio_broadcaster
+description: Radio Broadcaster app
+url: "https://github.com/Yagoor/app-radio-broadcaster/tree/main/radio_broadcaster"
+arch:
+  - aarch64
+  - amd64
+uart: true
+init: false
+options:
+  url: "https://dispatcher.rndfnk.com/hr/hr3/live/mp3/high"
+  transport: "serial:/dev/ttyACM0,1000000"
+  extra_args: "--manufacturer-data 87:00000000000000000000000000000000dffd"
+schema:
+  transport: "str?"
+  url: "str?"
+  extra_args: "str?"
+image: "ghcr.io/yagoor/app-radio-broadcaster"

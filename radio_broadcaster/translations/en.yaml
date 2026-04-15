@@ -1,0 +1,10 @@
+configuration:
+  url:
+    name: URL
+    description: The URL of the radio stream.
+  transport:
+    name: Transport
+    description: The transport method for the radio stream.
+  extra_args:
+    name: Extra Arguments
+    description: Additional arguments for the radio stream.
